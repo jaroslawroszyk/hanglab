@@ -1,0 +1,89 @@
+[
+  {
+    "id": "tendon-adaptation",
+    "category": "Badania",
+    "title": "Ścięgna adaptują się wolniej niż mięśnie",
+    "source": "Magnusson S.P., Kjaer M. (2019). The impact of loading, unloading, ageing and injury on the human tendon. The Journal of Physiology, 597(5), 1283–1298.",
+    "url": "https://doi.org/10.1113/JP275450",
+    "tldr": "Ścięgna reagują na obciążenie, ale kolagen w dojrzałej tkance wymienia się bardzo wolno, więc ich adaptacja trwa miesiące, a nie tygodnie. Mięśnie zyskują siłę szybciej, niż tkanka łączna jest gotowa ją przenieść. To jeden z powodów, dla których ambitni początkujący tak często łapią urazy palców.",
+    "tip": "Zwiększaj obciążenie na chwytotablicy małymi krokami (np. o 2–5% co 1–2 tygodnie) i trzymaj się planu także wtedy, gdy czujesz, że dasz radę więcej."
+  },
+  {
+    "id": "isometric-short-bouts",
+    "category": "Badania",
+    "title": "Izometria i krótkie bodźce dla tkanki łącznej",
+    "source": "Baar K. (2017). Minimizing Injury and Maximizing Return to Play: Lessons from Engineered Ligaments. Sports Medicine, 47(Suppl 1), 5–11.",
+    "url": "https://doi.org/10.1007/s40279-017-0719-x",
+    "tldr": "Komórki tkanki łącznej szybko przestają reagować na obciążenie: po ok. 5–10 minutach odpowiedź się wysyca, a pełną wrażliwość wraca po kilku godzinach (ok. 6 h). Krótkie sesje izometryczne powtarzane w ciągu dnia mogą więc dać ścięgnom więcej niż jeden długi trening.",
+    "tip": "Zamiast jednej długiej sesji wzmacniającej palce zrób dwa krótkie bloki po 5–10 minut, rozdzielone co najmniej 6 godzinami."
+  },
+  {
+    "id": "abrahangs",
+    "category": "Trening",
+    "title": "Abrahangs: częste, lekkie no-hangs (Abrahamsson)",
+    "source": "Gilmore N.K., Klimek C., Abrahamsson E., Baar K. (2024). Effects of Different Loading Programs on Finger Strength in Rock Climbers. Sports Medicine – Open, 10, 125.",
+    "tldr": "Stopy zostają na ziemi, ciągniesz krawądkę 18–22 mm przez 10 s z odczuwalnym, ale małym napięciem (autorzy szacują ok. 40% maksimum). W badaniu po zwisie było zwykle 20 s przerwy, 6 ustawień chwytu, a cała sesja trwała ok. 10 minut. W retrospektywnej analizie danych z aplikacji Crimpd przyrost siły po Abrahangs był porównywalny z max hangs, a połączenie obu metod dało największy efekt. To nie było badanie randomizowane, a siły ciągnięcia nikt nie mierzył.",
+    "tip": "Postaw stopy na wadze łazienkowej: ubytek ciężaru na wadze to siła, z jaką ciągniesz. Jeśli po sesji palce są zmęczone, ciągnąłeś za mocno.",
+    "url": "https://doi.org/10.1186/s40798-024-00793-7"
+  },
+  {
+    "id": "pcr-recovery",
+    "category": "Badania",
+    "title": "Resynteza fosfokreatyny (ATP-CP) między zwisami",
+    "source": "Harris R.C., Edwards R.H.T., Hultman E., Nordesjö L.O., Nylind B., Sahlin K. (1976). The time course of phosphorylcreatine resynthesis during recovery of the quadriceps muscle in man. Pflügers Archiv, 367(2), 137–142.",
+    "url": "https://doi.org/10.1007/BF00585149",
+    "tldr": "Odbudowa fosfokreatyny po wysiłku ma dwie fazy: szybką, z czasem połowicznym ok. 21–22 s, i wolną, z czasem połowicznym powyżej 170 s. Po pół minuty odpoczynku sporo już wraca, ale pełne odtworzenie zapasu trwa kilka minut. Krótkie przerwy oznaczają, że kolejny zwis zaczynasz z niepełnym zapasem energii.",
+    "tip": "W max hangs nie skracaj przerw poniżej 2–3 minut. Krótsze przerwy zamieniają trening siły maksymalnej w trening wytrzymałości."
+  },
+  {
+    "id": "max-hangs-edge",
+    "category": "Badania",
+    "title": "Max hangs: najpierw obciążenie, potem minimalna krawądka",
+    "source": "López-Rivera E., González-Badillo J.J. (2012). The effects of two maximum grip strength training methods using the same effort duration and different edge depth on grip endurance in elite climbers. Sports Technology, 5(3–4), 100–110.",
+    "url": "https://doi.org/10.1080/19346182.2012.716061",
+    "tldr": "Dziewięciu wspinaczy na poziomie ok. 8a+/b trenowało przez 8 tygodni dwiema metodami w odwrotnej kolejności: 10-sekundowe zwisy z maksymalnym obciążeniem na krawądce 18 mm oraz zwisy bez obciążenia na możliwie najmniejszej krawądce. Lepsze przyrosty siły i wytrzymałości chwytu dała kolejność „najpierw obciążenie, potem minimalna krawądka”. Próba była bardzo mała.",
+    "tip": "Blok max hangs zacznij od krawądki ok. 18–20 mm i dokładaj ciężar. Mniejsze listwy zostaw na późniejszą fazę."
+  },
+  {
+    "id": "sleep",
+    "category": "Regeneracja",
+    "title": "Sen to najtańszy suplement",
+    "source": "Fullagar H.H.K. i in. (2015). Sleep and Athletic Performance: The Effects of Sleep Loss on Exercise Performance, and Physiological and Cognitive Responses to Exercise. Sports Medicine, 45(2), 161–186.",
+    "url": "https://doi.org/10.1007/s40279-014-0260-0",
+    "tldr": "Przegląd badań wskazuje, że niedobór snu pogarsza zdolności wysiłkowe, zwłaszcza wytrzymałość i powtarzane wysiłki, a także koncentrację i podejmowanie decyzji. Wpływa też niekorzystnie na procesy regeneracyjne i hormonalne.",
+    "tip": "Celuj w 7–9 godzin snu. Po ciężkim dniu na chwytotablicy zaplanuj wcześniejsze pójście spać zamiast dokładać kolejną sesję."
+  },
+  {
+    "id": "collagen-vitc",
+    "category": "Regeneracja",
+    "title": "Żelatyna z witaminą C przed krótkim wysiłkiem",
+    "source": "Shaw G., Lee-Barthel A., Ross M.L.R., Wang B., Baar K. (2017). Vitamin C–enriched gelatin supplementation before intermittent activity augments collagen synthesis. The American Journal of Clinical Nutrition, 105(1), 136–143.",
+    "url": "https://doi.org/10.3945/ajcn.116.138594",
+    "tldr": "15 g żelatyny wzbogaconej witaminą C, przyjęte godzinę przed 6 minutami skakania na skakance, mniej więcej podwoiło we krwi marker syntezy kolagenu (PINP). Badanie było małe (8 mężczyzn, układ naprzemienny) i mierzyło markery, a nie urazy. W komentarzu redakcyjnym zwrócono uwagę, że część efektu może pochodzić od samej witaminy C.",
+    "tip": "Jeśli chcesz spróbować, przyjmij żelatynę albo kolagen ze źródłem witaminy C 30–60 minut przed krótką sesją no-hangs lub rehabilitacji palców."
+  },
+  {
+    "id": "horst-training-for-climbing",
+    "category": "Książki",
+    "title": "Eric J. Hörst – Training for Climbing",
+    "source": "Eric J. Hörst, Training for Climbing: The Definitive Guide to Improving Your Performance (3. wyd.), FalconGuides, 2016.",
+    "tldr": "Kompendium treningu wspinaczkowego: technika, psychika, siła i wytrzymałość specyficzna, planowanie, odżywianie i regeneracja. Hörst podkreśla, że większość wspinaczy ma największe rezerwy w technice i głowie, a trening palców ma sens dopiero na solidnej bazie.",
+    "tip": "Przed sesją siłową rozgrzewaj palce stopniowo przez 10–15 minut: od dużych chwytów i lekkich zwisów do docelowej intensywności."
+  },
+  {
+    "id": "anderson-rctm",
+    "category": "Książki",
+    "title": "Mark i Mike Anderson – The Rock Climber's Training Manual",
+    "source": "Michael L. Anderson, Mark L. Anderson, The Rock Climber's Training Manual: A Guide to Continuous Improvement, Fixed Pin Publishing, 2014.",
+    "tldr": "Książka opiera się na periodyzacji liniowej: kolejne bloki bazy, siły, mocy, wytrzymałości siłowej, szczytu formy i odpoczynku. Autorzy spopularyzowali m.in. repeatersy 7/3 na chwytotablicy oraz dokładne prowadzenie dziennika treningowego.",
+    "tip": "Zapisuj każdą sesję: chwyt, obciążenie i czas. Bez danych trudno ocenić, czy blok siłowy działa. Historia w HangLab to dobry początek."
+  },
+  {
+    "id": "feehally-beastmaking",
+    "category": "Książki",
+    "title": "Ned Feehally – Beastmaking",
+    "source": "Ned Feehally, Beastmaking: A fingers-first approach to becoming a better climber, Vertebrate Publishing, 2021.",
+    "tldr": "Książka czołowego brytyjskiego boulderowca i współzałożyciela firmy Beastmaker, nastawiona na siłę palców. Omawia trening na chwytotablicy i boardach, mobilność i core, z gotowymi ćwiczeniami i planami. Swoimi doświadczeniami dzielą się w niej m.in. Alex Honnold, Shauna Coxsey, Adam Ondra, Alex Puccio i Tomoa Narasaki.",
+    "tip": "Najpierw siła palców na dobrze znanych chwytach, potem objętość. Kilka sprawdzonych ćwiczeń robionych regularnie da więcej niż ciągłe zmienianie programu."
+  }
+]
